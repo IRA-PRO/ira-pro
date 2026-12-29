@@ -1,0 +1,1 @@
+const API = 'TEMPEL_URL_EXEC_DI_SINI';
