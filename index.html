@@ -1,6 +1,11 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>IRA PRO • Surabaya</title><link rel="stylesheet" href="style.css"></head>
-<body><div id="meter"><div id="bar" style="width:0%"></div><span id="percent">Membuka IRA PRO · 0%</span></div>
-<section id="gate"><form id="login"><div class="brand"><i>◢</i> IRA <em>PRO</em></div><small>PENJUALAN &nbsp; / &nbsp; SURABAYA</small><h1>Selamat datang</h1><label>Username<input name="user" value="bryan" autocomplete="username" required></label><label>PIN 6 angka<input name="pin" type="password" pattern="[0-9]{6}" maxlength="6" inputmode="numeric" required autocomplete="current-password" placeholder="• • • • • •"></label><button disabled class="primary">Masuk &nbsp; →</button><output></output></form></section>
-<div id="shell" hidden><aside><div class="brand"><i>◢</i> IRA <em>PRO</em></div><small>RUANG KERJA</small><nav></nav><footer>● &nbsp; bryan · Surabaya<button data-a="logout">Keluar ↗</button></footer></aside><main><header><h1 id="title"></h1><button data-a="refresh">↻ Muat ulang</button><button class="primary" data-a="new">＋ Pelanggan baru</button></header><div id="view"></div></main></div>
-<dialog id="picker"><button style="float:right" data-a="close">Tutup</button><h2>Cari wilayah</h2><input id="lookup" placeholder="Ketik kelurahan, kecamatan atau kode pos"><div id="matches"></div></dialog><div id="toast" hidden role="alert"></div><div id="report"></div>
-<script src="config.js"></script><script src="area.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>IRA PRO</title>
+<style>body{margin:0;background:#053b33;color:#fff;font:bold 17px system-ui;display:grid;min-height:100dvh;place-items:center;text-align:center}main{max-width:390px;padding:20px}strong,a{color:#ffd54f}small{font-size:12px;color:#c3e3d9}progress{accent-color:#ffd54f;width:80%}</style></head>
+<body><main><h1>IRA <strong>PRO</strong></h1><progress id="load" max="100" value="0"></progress><p id="msg">Memeriksa alamat aplikasi · 0%</p><a id="go" hidden>Buka IRA PRO</a><p><small>© 2027 IRA PRO. All rights reserved.</small></p></main>
+<script src="config.js"></script>
+<script>
+const msg=document.getElementById('msg'),go=document.getElementById('go');
+if(typeof API==='string'&&/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(API)){
+ go.href=API;go.hidden=false;document.getElementById('load').value=100;
+ msg.textContent='Alamat siap · 100%';location.replace(API);
+}else msg.textContent='Periksa URL /exec di config.js lalu muat ulang halaman.';
+</script></body></html>
